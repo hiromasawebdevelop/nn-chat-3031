@@ -15,5 +15,5 @@ ENV TZ=Asia/Tokyo
 WORKDIR /app
 COPY . /app
 RUN yarn install
-
+RUN htpasswd -bc /app/users.htpasswd admin password123
 CMD ["sh", "run.sh"]
